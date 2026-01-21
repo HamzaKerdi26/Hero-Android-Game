@@ -1,0 +1,51 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Hero Manager</string>
+
+    <!-- Form Labels and Hints -->
+    <string name="name_label">Name:</string>
+    <string name="name_hint">Enter hero name</string>
+
+    <string name="class_label">Class:</string>
+    <string name="class_hint">Enter hero class</string>
+
+    <string name="power_level_label">Power Level:</string>
+    <string name="power_level_hint">Enter power level</string>
+
+    <string name="guild_label">Guild:</string>
+    <string name="guild_hint">Enter guild name</string>
+
+    <!-- Hero Roles -->
+    <string name="roles_label">Roles:</string>
+    <string name="tank">Tank</string>
+    <string name="healer">Healer</string>
+    <string name="dps">DPS</string>
+
+    <!-- Buttons and Actions -->
+    <string name="add_button">Add Hero</string>
+    <string name="hero_added">Hero recruited</string>
+
+    <!-- Count Display -->
+    <string name="total_heroes">Total Heroes: %1$d</string>
+    <string name="total_heroes_default">Total Heroes: 0</string>
+
+    <!-- Menu Items -->
+    <string name="menu_home">Home</string>
+    <string name="menu_add">Add Hero</string>
+    <string name="menu_view">View Heroes</string>
+
+    <!-- Removed Restaurant-specific strings -->
+    <!--
+    <string name="address_label">Address</string>
+    <string name="address_hint">Enter hero address</string>
+    <string name="phone_label">Phone</string>
+    <string name="web_label">Web</string>
+    <string name="type_label">Type :</string>
+    <string name="on_table">on Table</string>
+    <string name="delivery">Delivery</string>
+    <string name="take_away">Take Away</string>
+    <string name="restaurant_added">Restaurant added</string>
+    <string name="total_restaurants">Total restaurants: %1$d</string>
+    <string name="total_restaurants_default">Total Restaurants: 0</string>
+    -->
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Purple circle background -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0"/>
+    
+    <!-- Fork - white, left side with 4 prongs -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60 L64,60 L64,85 L68,85 L68,60 L72,60 L72,85 L76,85 L76,60 L80,60 L80,85 L84,85 L84,60 L88,60 L88,88 Q88,94 84,94 L80,94 L80,140 L76,140 L76,94 L72,94 L72,94 L68,94 L68,94 L64,94 Q60,94 60,88 Z"/>
+    
+    <!-- Knife - white, right side -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M112,60 L116,60 L116,88 Q116,94 120,94 L120,140 L124,140 L124,94 Q128,94 128,88 L128,60 L132,60 L132,88 Q132,97 124,97 L120,97 L120,97 L116,97 Q112,97 112,88 Z"/>
+    
+    <!-- Banner ribbon at bottom -->
+    <path
+        android:fillColor="#5E35B1"
+        android:pathData="M30,150 L170,150 L170,172 L162,167 L100,175 L38,167 L30,172 Z"/>
+</vector>
